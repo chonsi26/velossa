@@ -1,0 +1,52 @@
+Basic Information
+Model Code: PU-864 ETERNA
+
+Model Name: VELOSSA PU-864 ETERNA
+
+Subtitle: ETERNA
+
+Category: Hypercar (Selected)
+
+Model Year: 2026
+
+Sort Order: 7
+
+Type Label: V12 TWIN-TURBO · OPEN-TOP
+
+Tagline: A symphony of carbon, titanium, and twelve cylinders.
+
+Base Price (€): 3,100,000
+
+Limited Units: 130
+
+Checkboxes: [x] Featured Model, [ ] Mark as New, [ ] Sold Out
+
+Performance Specs
+Power (HP): 864  
+
+0–100 KM/H (S): 2.9
+
+Top Speed (KM/H): 350
+
+Max RPM: 6,700
+
+Dry Weight (KG): 1,280  
+
+Engine / Drivetrain
+Configuration: V12 — 60° (Mercedes-AMG)  
+
+Displacement (Litres): 6.0  
+
+Induction Type: Twin-Turbocharged (Selected)
+
+Max Power (BHP): 864
+
+Peak Torque (NM): 1,100  
+
+Redline RPM: 7,000
+
+Hybrid Voltage (V): N/A
+
+Transmission: 7-SPEED MANUAL or AMT  
+
+Drive Layout: RWD (Selected)

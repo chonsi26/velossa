@@ -1,0 +1,52 @@
+Basic Information
+Model Code: RN-2100 ELECTRA
+
+Model Name: VELOSSA RN-2100 ELECTRA
+
+Subtitle: ELECTRA
+
+Category: Hypercar
+
+Model Year: 2026
+
+Sort Order: 6
+
+Type Label: ALL-ELECTRIC · QUAD-MOTOR  
+
+Tagline: Defying physics with every millisecond.
+
+Base Price (€): 2,500,000
+
+Limited Units: 40
+
+Checkboxes: [x] Featured Model, [ ] Mark as New, [ ] Sold Out
+
+Performance Specs
+Power (HP): 2,107  
+
+0–100 KM/H (S): 1.81
+
+Top Speed (KM/H): 412
+
+Max RPM: 24,000 (Electric Motor RPM)
+
+Dry Weight (KG): 2,300
+
+Engine / Drivetrain
+Configuration: Quad-Motor Liquid-Cooled  
+
+Displacement (Litres): N/A (Electric)
+
+Induction Type: Electric (Selected)
+
+Max Power (BHP): 2,107
+
+Peak Torque (NM): 2,360
+
+Redline RPM: 24,000
+
+Hybrid Voltage (V): 800
+
+Transmission: Single-Speed Independent Gearboxes  
+
+Drive Layout: AWD (All-Wheel Torque Vectoring)
