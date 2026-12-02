@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>SLSU | Interior Design</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>      
+              
+<!-- University branding and navigation -->
+<header>
+    <a class="brand" href="index.html">
+        <strong>SLSU</strong>
+
+        <span>
+            Southern Leyte State University
+
+            <!-- Campus name -->
+            <small class="campus">Sogod Campus</small>
+        </span>
+    </a>
+
+    <!-- Main navigation menu -->
+    <nav aria-label="Main navigation">
+        <a class="btn" href="index.html" aria-current="page">Home</a>
+        <a href="#program">Program</a>
+        <a href="#careers">Careers</a>
+        <a href="about.html">About Us</a>
+    </nav>
+</header>
+ 
+
+        <!-- Main page content -->
+        <main>
+            <!-- Program hero banner -->
+            <div class="hero">
+                <div class="copy">
+                    <!-- <img src="assets/program.png" alt="Interior Design program logo" width="175"> -->
+                    <div class="eyebrow">
+                        PROPOSED BACHELOR OF SCIENCE IN
+                    </div>
+                    <h1>Interior<br>Design</h1>
+                    <!-- <h3>Transform Spaces. Inspire Lives.</h3> -->
+                    <p>Explore creativity, functionality and sustainable design. Turn your ideas into meaningful spaces.</p>
+                    <div class="actions">
+                        <button class="btn" onclick="document.getElementById('apply').showModal()">Apply Now &rarr;</button><a class="btn outline" href="#program">Learn More &rarr;</a>
+                    </div>
+                </div>
+                <div class="photo">
+                    <img src="assets/students.jpg" alt="Two interior design students holding architectural drawings">
+                    <span>Reference photograph: PWC Davao</span>
+                </div>
+            </div>
+            <!-- Curriculum pillars -->
+            <div class="strip">
+                <div>
+                    <b>  Create</b>Design fundamentals
+                </div>
+                <div>
+                    <b>  Plan</b>Space and ergonomics
+                </div>
+                <div>
+                    <b>  Visualize</b>CAD and 3D modeling
+                </div>
+                <div>
+                    <b>  Sustain</b>Responsible interiors
+                </div>
+            </div>
+            <!-- Program overview -->
+            <section id="program">
+                <div class="eyebrow">
+                    EXPLORE THE PROGRAM
+                </div>
+                <h2>Design with purpose.</h2>
+                <p>Our proposed BS Interior Design program combines artistic expression, technical skills and environmental awareness to create functional, comfortable and beautiful interiors.</p>
+                <!-- Content cards -->
+                <div class="cards">
+                    <article class="card">
+                        <h3>Creative studio</h3>Color theory, drawing and design fundamentals.
+                    </article>
+                    <article class="card">
+                        <h3>Space planning</h3>Ergonomics, furniture and lighting design.
+                    </article>
+                    <article class="card">
+                        <h3>Digital & sustainable design</h3>CAD, 3D visualization and material selection.
+                    </article>
+                </div>
+            </section>
+            <!-- Career opportunities -->
+            <section id="careers">
+                <h2>Career opportunities</h2>
+                <!-- Content cards -->
+                <div class="cards">
+                    <article class="card">
+                        Interior design (subject to licensure)
+                    </article>
+                    <article class="card">
+                        Space planning and furniture design
+                    </article>
+                    <article class="card">
+                        3D visualization and hospitality design
+                    </article>
+                </div>
+            </section>
+        </main>
+        <!-- Admission information dialog -->
+        <dialog id="apply">
+            <h2>Admission inquiry</h2><p>This is a proposed program and a classroom prototype. Applications are not open through this website. Visit the official university website for current admission information.</p>
+            <div class="actions">
+                <a class="btn" href=>Visit SLSU</a>
+                <form method="dialog">
+                    <button class="btn outline">Close</button>
+                </form>
+            </div>
+        </dialog>
+        <!-- Footer
+        <footer>
+            Academic campaign concept | FORMA Studio &middot; <a href="about.html">Meet the team &rarr;</a>
+        </footer> -->
+    </body>
+</html>

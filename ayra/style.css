@@ -1,0 +1,445 @@
+
+/* ==================================================
+   FORMA Studio - Shared Website Styles
+   Program: Bachelor of Science in Interior Design
+   Theme: Sophisticated Blue and Warm Neutral Palette
+   ================================================== */
+
+/* COLOR PALETTE
+   #16324F - Midnight Blue: Professionalism and elegance
+   #507DBC - Muted Royal Blue: Creativity and innovation
+   #A3CEF1 - Soft Sky Blue: Calmness and openness
+   #D8C3A5 - Warm Sand Beige: Comfort and warmth
+   #F7F5F0 - Ivory White: Simplicity and cleanliness
+   #FFFFFF - White: Clarity and readability
+*/
+
+
+/* ==================================================
+   1. GLOBAL STYLES
+   Controls the overall appearance of the website.
+   ================================================== */
+
+/* Includes padding and borders in element dimensions */
+* {
+    box-sizing: border-box;
+}
+
+/* Enables smooth scrolling when clicking navigation links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Sets the default background, text color, and font */
+body {
+    margin: 0;
+    background: #F7F5F0; /* Ivory White background */
+    color: #16324F;      /* Midnight Blue text */
+    font: 17px Arial, sans-serif;
+}
+
+
+/* ==================================================
+   2. HEADER AND NAVIGATION
+   Controls the website header, branding, and menu.
+   ================================================== */
+
+header {
+    height: 80px;
+    background: white;
+    display: flex;
+    align-items: center;             /* Vertically centers content */
+    justify-content: space-between; /* Separates brand and menu */
+    padding: 0 5%;
+    border-bottom: 3px solid #D8C3A5; /* Warm Sand Beige accent */
+}
+
+/* University brand and logo container */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #16324F;
+    font-weight: bold;
+}
+
+/* Campus name below the university name */
+.brand .campus {
+    display: block;
+    font-size: 15px;
+    font-weight: normal;
+    color: #507DBC; /* Muted Royal Blue */
+    margin-top: 4px;
+}
+
+
+/* Main university brand text */
+.brand strong {
+    font: bold 40px Georgia;
+}
+
+/* Smaller supporting university text */
+.brand small {
+    display: block;
+    font-size: 15px;
+}
+
+/* Arranges navigation links horizontally */
+nav {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+/* Removes default link colors and underlines */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Underlines navigation links during interaction */
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+
+/* ==================================================
+   3. BUTTON STYLES
+   Controls Apply Now, Learn More, and other buttons.
+   ================================================== */
+
+/* Primary button appearance */
+.btn {
+    display: inline-block;
+    background: #16324F; /* Midnight Blue */
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px; /* Creates rounded buttons */
+    font-weight: bold;
+    border: 2px solid #16324F;
+}
+
+/* Secondary button with a transparent background */
+.outline {
+    background: transparent;
+    color: #16324F;
+}
+
+
+/* ==================================================
+   4. HOMEPAGE HERO SECTION
+   Introduces the proposed Interior Design program.
+   ================================================== */
+
+/* Creates a two-column layout for text and image */
+.hero {
+    display: grid;
+    grid-template-columns: 46% 54%;
+    min-height: 590px;
+    background: #F7F5F0;
+}
+
+/* Controls the spacing of the hero text content */
+.copy {
+    padding: 55px 8% 40px 11%;
+    align-self: center;
+}
+
+/* Small introductory text above the main heading */
+.eyebrow {
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #16324F;
+}
+
+/* Main heading with responsive font size */
+h1 {
+    font: bold clamp(44px, 5vw, 76px)/.98 Georgia;
+    margin: 16px 0;
+}
+
+/* Secondary headings for website sections */
+h2 {
+    font: bold 36px Georgia;
+    margin: 0 0 20px;
+}
+
+/* Improves paragraph readability through line spacing */
+p {
+    line-height: 1.65;
+}
+
+
+/* ==================================================
+   5. HERO IMAGE
+   Controls the appearance of the Interior Design photo.
+   ================================================== */
+
+/* Main image container */
+.photo {
+    position: relative;
+    overflow: hidden;
+
+    /* Creates a curved upper-left corner */
+    border-radius: 100px 0 0 0;
+
+    /* Adds a Warm Sand Beige decorative border */
+    border-left: 10px solid #D8C3A5;
+
+    min-height: 540px;
+}
+
+/* Makes the image fill its container without distortion */
+.photo img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    object-position: 57% center;
+}
+
+/* Image caption or photo credit */
+.photo span {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #fff;
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+/* Arranges the hero buttons horizontally */
+.actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+
+/* ==================================================
+   6. CURRICULUM STRIP
+   Displays the four core curriculum pillars.
+   ================================================== */
+
+/* Creates four equally sized curriculum columns */
+.strip {
+    background: #16324F; /* Midnight Blue background */
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 32px 5%;
+    gap: 20px;
+    text-align: center;
+}
+
+/* Adds a Soft Sky Blue divider between columns */
+.strip div + div {
+    border-left: 1px solid #A3CEF1;
+}
+
+/* Emphasizes curriculum titles */
+.strip b {
+    display: block;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+
+/* ==================================================
+   7. SECTIONS AND CARDS
+   Used for program information, careers, and team members.
+   ================================================== */
+
+/* Provides consistent spacing for website sections */
+section {
+    padding: 65px 7%;
+    scroll-margin-top: 20px;
+}
+
+/* Arranges cards into three equal columns */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Individual information card */
+.card {
+    background: white;
+    border: 1px solid #D8C3A5; /* Warm Sand Beige border */
+    padding: 26px;
+    border-radius: 12px;
+}
+
+/* Controls the spacing of card headings */
+.card h3 {
+    margin: 12px 0;
+}
+
+
+/* ==================================================
+   8. TEAM LOGO PLACEHOLDERS
+   Displays the individual logos of the design team.
+   ================================================== */
+
+.mark {
+    width: 110px;
+    height: 110px;
+    display: grid;
+
+    /* Centers the placeholder content */
+    place-items: center;
+
+    background: #A3CEF1;       /* Soft Sky Blue */
+    border: 2px dashed #507DBC; /* Muted Royal Blue */
+    border-radius: 12px;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+/* ==================================================
+   9. AGENCY INTRODUCTION
+   Introduces FORMA Studio on the About Us page.
+   ================================================== */
+
+/* Agency introduction container */
+.teamhero {
+    background: #16324F;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Controls the agency logo appearance */
+.teamhero img {
+    width: 230px;
+    background: #F7F5F0;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+
+/* ==================================================
+   10. FOOTER
+   Displays copyright and supporting information.
+   ================================================== */
+
+footer {
+    padding: 25px 7%;
+    background: #16324F;
+    color: white;
+    font-size: 14px;
+}
+
+
+/* ==================================================
+   11. ADMISSION DIALOG
+   Controls the Apply Now pop-up window.
+   ================================================== */
+
+/* Main admission dialog box */
+dialog {
+    border: 0;
+    border-radius: 16px;
+    padding: 32px;
+    max-width: 500px;
+    color: #16324F;
+}
+
+/* Darkens the background when the dialog is open */
+dialog::backdrop {
+    background: #0008;
+}
+
+/* Displays a pointer cursor over clickable buttons */
+button {
+    cursor: pointer;
+    font: inherit;
+}
+
+/* Provides visible outlines for keyboard navigation */
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #507DBC;
+    outline-offset: 4px;
+}
+
+
+/* ==================================================
+   12. RESPONSIVE LAYOUT
+   Adjusts the website for tablets and smaller screens.
+   ================================================== */
+
+@media (max-width: 850px) {
+
+    /* Allows header elements to wrap on smaller screens */
+    header {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    /* Prevents navigation links from overflowing */
+    nav {
+        flex-wrap: wrap;
+    }
+
+    /* Changes the hero from two columns to one column */
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    /* Reduces the hero image height */
+    .photo {
+        min-height: 350px;
+    }
+
+    /* Changes curriculum and cards into two columns */
+    .strip,
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Allows agency content to wrap */
+    .teamhero {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ==================================================
+   13. COLOR ACCENTS AND INTERACTION EFFECTS
+   Applies the Sophisticated Blue and Warm Neutral theme.
+   ================================================== */
+
+/* Changes button colors when the mouse hovers over them */
+.btn:hover {
+    background: #D8C3A5; /* Warm Sand Beige */
+    color: #16324F;      /* Midnight Blue */
+}
+
+/* Maintains consistent card heading colors */
+.card h3 {
+    color: #16324F;
+}
+
+/* Adds a decorative blue line beside introductory text */
+.eyebrow {
+    border-left: 4px solid #507DBC;
+    padding-left: 10px;
+}
+
+/* Highlights curriculum titles against the dark background */
+.strip b {
+    color: #A3CEF1;
+}
+
+
+/* ==================================================
+   END OF STYLESHEET
+   ================================================== */
